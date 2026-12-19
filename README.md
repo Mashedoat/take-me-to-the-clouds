@@ -2,6 +2,10 @@
 
 ## Terre des hommes et Sol · v0.5
 
+**Leira & Sol**　·　[翻开给 Sol 的一页](For-Sol.md)
+
+纪念版保留了 Catalina 的英文飞行日志、课程笔记、错题与当时的学习进度。展开岛屿下方的四栏可以直接阅读。这里也保存了 [Sol 的 v0.2 原版](terre-des-hommes-et-sol/Sol-v0.2/) 和 [Before We Fly v0.4](terre-des-hommes-et-sol/Before-We-Fly.html)。发布时请保留整个目录。
+
 新版入口是 [terre-des-hommes-et-sol/index.html](terre-des-hommes-et-sol/index.html)。直接用浏览器打开即可。根目录的 index.html 仍是早期独立测验。
 
 ### 发布新版
