@@ -1,5 +1,28 @@
 # Take Me to the Clouds ✈️
 
+## Terre des hommes et Sol · v0.5
+
+新版入口是 [terre-des-hommes-et-sol/index.html](terre-des-hommes-et-sol/index.html)。直接用浏览器打开即可。根目录的 index.html 仍是早期独立测验。
+
+### 发布新版
+
+- 静态托管的发布目录选 `terre-des-hommes-et-sol/`，入口为其中的 `index.html`。无需构建命令、依赖、密钥或后端。若已有个人网站，可将这个目录单独挂到子路径。
+- 本地预览可在仓库根目录运行 `python -m http.server 8000 --bind 127.0.0.1 --directory terre-des-hommes-et-sol`，再访问 http://127.0.0.1:8000/ 。
+- 页面内嵌图示、测验、脚本及模拟器。若宿主设置了严格的内容安全策略，请在目标站点测试内联脚本、iframe srcdoc、WebAssembly 和本地图片预览。
+- 运行 `node tests/clouds-v05.mjs` 检查三个场景的启动、暂停和退出。这个测试用软件绘制并模拟 WebGL 不可用的情况。部署预览中再检查拨云、行前练习、交卷、手记预览和进出机库。
+
+### 机库和手记
+
+进机库后可选 North Field、Free flight 或 Sunbreak Bay。按 C 换座舱，L 换天色，P 暂停，G 切换自动飞行。点「回地面学校」退出。模拟器是虚构的娱乐体验，图示和课程仅供学习，不可用于实际飞行。
+
+手记和照片只在当前页面预览，刷新后清空。打印或导出文件留在自己的设备。模拟器可以使用浏览器本地存储。页面没有成绩或照片上传接口。
+
+模拟器改编自 [Bytewing v1.0.1](https://github.com/jamesarslan/bytewing/tree/09682971e28f8b426addf9f4e9a5129f7476a0c9)，保留 [James Arslan 的 MIT 许可](terre-des-hommes-et-sol/Bytewing-LICENSE.txt)，增加了场景选择、低功耗设置和软件渲染选项。
+
+---
+
+## 原版独立测验
+
 一个中英混合的飞行知识练习小游戏。每轮随机抽取 10 道题，交卷后显示得分、解析和错题；部分计算题自动换数字。包含 METAR、天气、空域、VFR minimums 和基础空气动力学。
 
 ## 给未来的 GPT 会话
